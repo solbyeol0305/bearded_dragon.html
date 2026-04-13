@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>비어디드 레곤</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1a0e06;--surface:#281808;--surface2:#30200e;--accent:#e88030;--accent2:#f8c080;--gold:#f8e040;--text:#e8c898;--muted:#886840;--border:#3a2010;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;min-height:100vh;padding-bottom:60px;}
+.hero{position:relative;height:260px;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 25% 65%,rgba(232,128,48,0.22) 0%,transparent 52%),radial-gradient(ellipse at 80% 20%,rgba(248,224,64,0.12) 0%,transparent 45%),linear-gradient(170deg,#301808 0%,#1a0e06 100%);}
+.hero-content{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:0 24px 28px;}
+.hero-tag{display:inline-flex;align-items:center;gap:6px;background:rgba(232,128,48,0.1);border:1px solid rgba(232,128,48,0.3);color:var(--accent);font-size:10px;letter-spacing:2.5px;text-transform:uppercase;padding:5px 12px;border-radius:20px;margin-bottom:12px;width:fit-content;}
+.hero-name{font-family:'Playfair Display',serif;font-size:34px;line-height:1.05;color:#fff;}
+.hero-name span{color:var(--accent);}
+.hero-sci{font-family:'Playfair Display',serif;font-style:italic;font-size:14px;color:var(--muted);margin-top:5px;}
+.hero-illo{position:absolute;right:16px;bottom:16px;font-size:100px;opacity:0.75;filter:drop-shadow(0 0 28px rgba(232,128,48,0.5));animation:breathe 5s ease-in-out infinite;z-index:1;}
+@keyframes breathe{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(3deg) translateY(-10px)}}
+.body{padding:24px 20px 0;max-width:480px;margin:0 auto;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:24px;}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 6px;text-align:center;}
+.stat-val{font-family:'Playfair Display',serif;font-size:17px;color:var(--accent2);display:block;line-height:1;}
+.stat-key{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:0.5px;margin-top:4px;display:block;}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin-bottom:12px;}
+.card-title{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:12px;display:flex;align-items:center;gap:7px;}
+.card-title::after{content:'';flex:1;height:1px;background:var(--border);}
+.card p{font-size:13.5px;line-height:1.8;color:#c8a878;font-weight:300;}
+.origin{display:flex;align-items:center;gap:12px;background:var(--surface2);border-radius:12px;padding:14px 16px;margin-bottom:12px;border:1px solid var(--border);}
+.origin-flag{font-size:28px;}
+.origin-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:2px;}
+.origin-val{font-size:13.5px;color:var(--text);}
+.habitat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.habitat-item{background:var(--surface2);border-radius:10px;padding:12px 14px;display:flex;align-items:flex-start;gap:10px;}
+.habitat-icon{font-size:20px;flex-shrink:0;margin-top:1px;}
+.habitat-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;display:block;margin-bottom:2px;}
+.habitat-val{font-size:13px;color:var(--text);font-weight:400;}
+.diet-item{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.diet-item:last-child{margin-bottom:0;}
+.diet-icon{font-size:18px;flex-shrink:0;}
+.diet-label{font-size:13px;color:#c8a878;flex:1;}
+.bar-track{width:70px;height:5px;background:var(--border);border-radius:3px;flex-shrink:0;}
+.bar-fill{height:5px;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--gold));}
+.tags{display:flex;flex-wrap:wrap;gap:7px;}
+.tag{background:rgba(232,128,48,0.1);border:1px solid rgba(232,128,48,0.25);color:var(--accent2);font-size:11.5px;padding:5px 12px;border-radius:20px;}
+.funfact{border-left:3px solid var(--accent);background:linear-gradient(to right,rgba(232,128,48,0.08),transparent);border-radius:0 12px 12px 0;padding:14px 16px;margin-top:12px;}
+.funfact-label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:5px;}
+.funfact p{font-size:13px;color:#c8a878;line-height:1.75;font-weight:300;}
+.funfact p strong{color:var(--accent2);font-weight:400;}
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="hero-bg"></div>
+<div class="hero-illo">🦎</div>
+<div class="hero-content">
+<div class="hero-tag">● Live Animal · 생물</div>
+<div class="hero-name">비어디드 <span>레곤</span></div>
+<div class="hero-sci">Pogona vitticeps</div>
+</div>
+</div>
+<div class="body">
+<div class="stats">
+<div class="stat"><span class="stat-val">60cm</span><span class="stat-key">최대 전장</span></div>
+<div class="stat"><span class="stat-val">15년</span><span class="stat-key">수명</span></div>
+<div class="stat"><span class="stat-val">30%</span><span class="stat-key">습도</span></div>
+<div class="stat"><span class="stat-val">42°C</span><span class="stat-key">바스킹</span></div>
+</div>
+<div class="origin"><div class="origin-flag">🦘</div><div><div class="origin-label">원산지 · Origin</div><div class="origin-val">호주 중부 반건조 지역 · 사막 초원</div></div></div>
+<div class="card"><div class="card-title">소개</div><p>호주 중부 건조 지역 원산의 아가마과 도마뱀입니다. 턱 아래 <strong>가시 수염(beard)</strong>을 부풀려 위협하거나 감정을 표현합니다. 온순하고 사람을 잘 따르는 성격으로 전 세계에서 가장 인기 있는 반려 파충류 중 하나입니다.</p></div>
+<div class="card"><div class="card-title">사육 환경</div>
+<div class="habitat-grid">
+<div class="habitat-item"><span class="habitat-icon">🌡</span><div><span class="habitat-label">서늘한 쪽</span><span class="habitat-val">24~27°C</span></div></div>
+<div class="habitat-item"><span class="habitat-icon">☀️</span><div><span class="habitat-label">바스킹</span><span class="habitat-val">40~45°C</span></div></div>
+<div class="habitat-item"><span class="habitat-icon">🌙</span><div><span class="habitat-label">야간 온도</span><span class="habitat-val">18~22°C</span></div></div>
+<div class="habitat-item"><span class="habitat-icon">💡</span><div><span class="habitat-label">UVB 조명</span><span class="habitat-val">14% · 12시간</span></div></div>
+</div></div>
+<div class="card"><div class="card-title">먹이 (잡식성)</div>
+<div class="diet-item"><span class="diet-icon">🥬</span><span class="diet-label">채소·잎 (성체 주식 80%)</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div></div>
+<div class="diet-item"><span class="diet-icon">🦗</span><span class="diet-label">귀뚜라미 · 두비아 로치</span><div class="bar-track"><div class="bar-fill" style="width:60%"></div></div></div>
+<div class="diet-item"><span class="diet-icon">🍓</span><span class="diet-label">과일 (간식)</span><div class="bar-track"><div class="bar-fill" style="width:15%"></div></div></div>
+<div class="diet-item"><span class="diet-icon">🦴</span><span class="diet-label">칼슘·비타민 더스팅 필수</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div></div>
+</div>
+<div class="card"><div class="card-title">특징</div><div class="tags"><span class="tag">🧔 수염 부풀리기</span><span class="tag">☀️ 주행성</span><span class="tag">🤗 핸들링 가능</span><span class="tag">👋 팔 흔들기</span><span class="tag">🏜 건조 선호</span><span class="tag">🌈 다양한 모프</span></div></div>
+<div class="funfact"><div class="funfact-label">✦ 알고 계셨나요?</div><p>비어디드 레곤은 <strong>"팔 흔들기(arm waving)"</strong>를 합니다! 앞발을 들어 천천히 흔드는 행동은 복종의 표시로, 주로 암컷이나 하위 개체가 상위 개체에게 보이는 행동입니다.</p></div>
+</div>
+</body>
+</html>
